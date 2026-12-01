@@ -1,6 +1,6 @@
 # Weekly Performance Summary
 
-Range: 2026-11-17 to 2026-11-24 (last 7 days)
+Range: 2026-11-24 to 2026-12-01 (last 7 days)
 
 ## Averages (Last 7 Days)
 
@@ -46,14 +46,14 @@ Range: 2026-11-17 to 2026-11-24 (last 7 days)
 | https://www.edgenyc.com/events/sky-high-yoga/ | mobile Δ | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | https://www.edgenyc.com/events/sky-high-yoga/ | desktop | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 | https://www.edgenyc.com/events/sky-high-yoga/ | desktop Δ | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| https://www.edgenyc.com/en/buy-tickets | mobile | 39.8 | 9764 | 0.011 | 0 | 130 | 2610 | 7136 |
-| https://www.edgenyc.com/en/buy-tickets | mobile Δ | -0.3 | +342.2 | +0.0 | 0.0 | +52.9 | -408.5 | +274.1 |
-| https://www.edgenyc.com/en/buy-tickets | desktop | 87.4 | 1638 | 0.020 | 0 | 199 | 126 | 2961 |
-| https://www.edgenyc.com/en/buy-tickets | desktop Δ | -2.5 | +29.6 | +0.0 | 0.0 | +114.8 | +28.0 | +1279.4 |
-| https://www.edgenyc.com/en/sky-skate | mobile | 56.6 | 4213 | 0.069 | 0 | 283 | 2070 | 4248 |
-| https://www.edgenyc.com/en/sky-skate | mobile Δ | +2.4 | -1433.3 | +0.0 | 0.0 | +216.9 | -448.1 | +457.6 |
-| https://www.edgenyc.com/en/sky-skate | desktop | 78.8 | 1368 | 0.261 | 0 | 65 | 129 | 1259 |
-| https://www.edgenyc.com/en/sky-skate | desktop Δ | +3.4 | -306.5 | +0.0 | 0.0 | -77.3 | -78.8 | -222.5 |
+| https://www.edgenyc.com/en/buy-tickets | mobile | 43.8 | 9433 | 0.027 | 0 | 53 | 2343 | 6651 |
+| https://www.edgenyc.com/en/buy-tickets | mobile Δ | +4.0 | -330.6 | +0.0 | 0.0 | -77.1 | -266.9 | -484.9 |
+| https://www.edgenyc.com/en/buy-tickets | desktop | 91.4 | 1476 | 0.030 | 0 | 73 | 91 | 1305 |
+| https://www.edgenyc.com/en/buy-tickets | desktop Δ | +4.1 | -161.7 | +0.0 | 0.0 | -126.4 | -34.5 | -1656.6 |
+| https://www.edgenyc.com/en/sky-skate | mobile | 56.8 | 6749 | 0.087 | 0 | 125 | 3030 | 3986 |
+| https://www.edgenyc.com/en/sky-skate | mobile Δ | +0.2 | +2535.3 | +0.0 | 0.0 | -158.2 | +959.4 | -262.0 |
+| https://www.edgenyc.com/en/sky-skate | desktop | 79.0 | 1451 | 0.197 | 0 | 40 | 203 | 1302 |
+| https://www.edgenyc.com/en/sky-skate | desktop Δ | +0.2 | +82.7 | -0.1 | 0.0 | -24.1 | +73.2 | +43.1 |
 
 Notes:
 - Perf increases are good; decreases are bad. For timing metrics, lower is better.
