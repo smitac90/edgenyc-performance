@@ -571,3 +571,5 @@ timestamp_iso,url,field_scope,lcp_p75_ms,cls_p75,inp_p75_ms,ttfb_p75_ms
 2026-12-02T12:56:34.591Z,https://www.edgenyc.com/en/sky-skate,origin,1544,0.04,137,995
 2026-12-03T17:03:53.295Z,https://www.edgenyc.com/en/buy-tickets,origin,1539,0.04,137,992
 2026-12-03T17:03:53.295Z,https://www.edgenyc.com/en/sky-skate,origin,1539,0.04,137,992
+2026-12-04T22:22:14.318Z,https://www.edgenyc.com/en/buy-tickets,origin,1538,0.04,137,994
+2026-12-04T22:22:14.318Z,https://www.edgenyc.com/en/sky-skate,origin,1538,0.04,137,994
