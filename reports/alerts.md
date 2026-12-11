@@ -60,10 +60,11 @@ The following metrics breached thresholds in the latest run:
 | https://www.edgenyc.com/events/sky-high-yoga/ | mobile | speed_index_ms | 9323 | 3400 |
 | https://www.edgenyc.com/events/sky-high-yoga/ | desktop | lh_performance | 82 | 90 |
 | https://www.edgenyc.com/en/buy-tickets | mobile | lh_performance | 44 | 90 |
-| https://www.edgenyc.com/en/buy-tickets | mobile | lcp_ms | 5624 | 2500 |
-| https://www.edgenyc.com/en/buy-tickets | mobile | tbt_ms | 5801 | 200 |
-| https://www.edgenyc.com/en/buy-tickets | mobile | speed_index_ms | 7766 | 3400 |
-| https://www.edgenyc.com/en/sky-skate | mobile | lh_performance | 68 | 90 |
-| https://www.edgenyc.com/en/sky-skate | mobile | tbt_ms | 1213 | 200 |
-| https://www.edgenyc.com/en/sky-skate | mobile | speed_index_ms | 4146 | 3400 |
+| https://www.edgenyc.com/en/buy-tickets | mobile | lcp_ms | 5682 | 2500 |
+| https://www.edgenyc.com/en/buy-tickets | mobile | tbt_ms | 1752 | 200 |
+| https://www.edgenyc.com/en/buy-tickets | mobile | speed_index_ms | 7327 | 3400 |
+| https://www.edgenyc.com/en/sky-skate | mobile | lh_performance | 66 | 90 |
+| https://www.edgenyc.com/en/sky-skate | mobile | tbt_ms | 1773 | 200 |
+| https://www.edgenyc.com/en/sky-skate | mobile | speed_index_ms | 4534 | 3400 |
+| https://www.edgenyc.com/en/sky-skate | desktop | lh_performance | 89 | 90 |
 | https://www.edgenyc.com/en/sky-skate | desktop | cls | 0.198 | 0.100 |
